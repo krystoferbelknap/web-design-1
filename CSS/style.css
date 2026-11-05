@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+site-header {
+  padding: 24px;
+  border-bottom: 1px solid #ddd;
+}
+
+hero {
+  padding: 64px 24px;
+  background: #f5f5f5;
+}
+
+section {
+  padding: 40px 24px;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid #ddd;
+}
