@@ -1,32 +1,573 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>The Wishful Thinkers Wiki</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <h1>The Wishful Thinkers</h1>
-      <nav>
-        <a href="about">About</a>
-        <a href="work">Work</a>
-        <a href="contact">Contact</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Explore the worlds, creatures, and stories of The Wishful Thinkers."
+  >
+
+  <title>The Wishful Thinkers</title>
+
+  <link rel="stylesheet" href="CSS/style.css">
+  <script src="community-tabs.js" defer></script>
+  <script src="header-navigation.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Skip to main content
+  </a>
+
+  <!-- Sticky header: desktop dropdowns and an accessible mobile hamburger menu. -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <div class="site-header__top">
+        <a class="site-logo" href="index.html">
+          <img
+            src="images/TWT-Wordmark-White1.svg"
+            alt="The Wishful Thinkers — home"
+            width="288"
+            height="78"
+          >
+        </a>
+
+        <button
+          class="mobile-menu-toggle"
+          type="button"
+          aria-controls="site-navigation"
+          aria-expanded="false"
+          aria-label="Open navigation menu"
+        >
+          <span class="mobile-menu-toggle__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="mobile-menu-toggle__text">Menu</span>
+        </button>
+      </div>
+
+      <nav class="primary-nav" id="site-navigation" aria-label="Main navigation">
+        <ul class="primary-nav__list">
+        <li class="nav-item">
+          <div class="nav-item__row">
+            <a class="nav-item__primary" href="geography.html">Geography</a>
+            <button class="nav-item__toggle" type="button" aria-controls="submenu-geography" aria-expanded="false" aria-label="Toggle Geography submenu">
+              <span class="nav-item__toggle-label">Geography</span>
+              <svg class="nav-item__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="nav-submenu" id="submenu-geography">
+              <li class="nav-submenu__overview"><a href="geography.html">Geography Overview</a></li>
+              <li><a href="worlds.html">Worlds</a></li>
+              <li><a href="planes.html">Planes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <div class="nav-item__row">
+            <a class="nav-item__primary" href="field-reports.html">Field Reports</a>
+            <button class="nav-item__toggle" type="button" aria-controls="submenu-field-reports" aria-expanded="false" aria-label="Toggle Field Reports submenu">
+              <span class="nav-item__toggle-label">Field Reports</span>
+              <svg class="nav-item__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="nav-submenu" id="submenu-field-reports">
+              <li class="nav-submenu__overview"><a href="field-reports.html">Field Reports Overview</a></li>
+              <li><a href="organizations.html">Organizations</a></li>
+              <li><a href="characters.html">Characters</a></li>
+              <li><a href="bestiary.html">Bestiary</a></li>
+              <li><a href="pantheon.html">Pantheon</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <div class="nav-item__row">
+            <a class="nav-item__primary" href="resources.html">Resources</a>
+            <button class="nav-item__toggle" type="button" aria-controls="submenu-resources" aria-expanded="false" aria-label="Toggle Resources submenu">
+              <span class="nav-item__toggle-label">Resources</span>
+              <svg class="nav-item__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="nav-submenu" id="submenu-resources">
+              <li class="nav-submenu__overview"><a href="resources.html">Resources Overview</a></li>
+              <li><a href="rules.html">Rules</a></li>
+              <li><a href="glossary.html">Glossary</a></li>
+              <li><a href="about-the-author.html">About the Author</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <div class="nav-item__row">
+            <a class="nav-item__primary" href="community.html">Community</a>
+            <button class="nav-item__toggle" type="button" aria-controls="submenu-community" aria-expanded="false" aria-label="Toggle Community submenu">
+              <span class="nav-item__toggle-label">Community</span>
+              <svg class="nav-item__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="nav-submenu" id="submenu-community">
+              <li class="nav-submenu__overview"><a href="community.html">Community Overview</a></li>
+              <li><a href="news.html">News</a></li>
+              <li><a href="forum.html">Forum</a></li>
+              <li><a href="roadmap.html">Roadmap</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <div class="nav-item__row">
+            <a class="nav-item__primary" href="#play">Play Now</a>
+            <button class="nav-item__toggle" type="button" aria-controls="submenu-play" aria-expanded="false" aria-label="Toggle Play Now submenu">
+              <span class="nav-item__toggle-label">Play Now</span>
+              <svg class="nav-item__chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <ul class="nav-submenu" id="submenu-play">
+              <li class="nav-submenu__overview"><a href="#play">Play Now Overview</a></li>
+              <li><a href="kickstarter.html">Support on Kickstarter</a></li>
+              <li><a href="one-shots.html">One-Shots</a></li>
+          </ul>
+        </li>
+        </ul>
       </nav>
-    </header>
-    <main>
-      <section class="hero">
-        <h2>Designing simple, clear websites</h2>
-        <p>This is our hero section. We'll design it later in Figma.</p>
-      </section>
-      <section id="about">
-        <h2>About</h2>
-        <p>Short paragraph about who you are.</p>
-      </section>
-    </main>
-    <footer>
-      <p>© 2026 The Wishful Thinkers</p>
-    </footer>
-  </body>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section
+      class="world-section"
+      id="world"
+      aria-labelledby="world-heading"
+    >
+      <div class="container world-layout">
+        <div class="section-content">
+          <p class="eyebrow">
+            Find your bearings, traveler.
+          </p>
+
+          <h1 id="world-heading">
+            The World of Ghen’hara
+          </h1>
+
+          <p>
+            The Wishful Thinkers takes place primarily within the world of
+            Ghen’hara, a newly discovered planet whose fate is being pulled
+            by all manner of forces.
+          </p>
+
+          <a class="button button--cream" href="geography.html">
+            Explore Now
+          </a>
+        </div>
+
+        <div class="world-map">
+          <img
+            src="images/Ghen'Hara.webp"
+            alt="Map of Ghen’hara showing its continents, regions, and oceans."
+          >
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="bestiary-section"
+      id="bestiary"
+      aria-labelledby="bestiary-heading"
+    >
+      <div class="container bestiary-layout">
+        <div class="section-content">
+          <p class="eyebrow">
+            The world lives around you, whether you like it or not...
+          </p>
+
+          <h2 id="bestiary-heading">
+            Bestiary &amp; Societies
+          </h2>
+
+          <!-- Replace this short introduction with your final copy. -->
+          <p>
+            Discover the creatures, organizations, and civilizations
+            within The Wishful Thinkers.
+          </p>
+
+          <a class="button button--cream" href="bestiary.html">
+            Learn More
+          </a>
+        </div>
+
+        <div class="bestiary-artwork" aria-label="Explore bestiary categories">
+          <!-- These are navigation links. Update their href values when your category pages are ready. -->
+          <a class="creature-portrait creature-portrait--one" href="monsters.html">
+            <span class="creature-portrait__art" aria-hidden="true">
+              <!-- Add artwork later, inside this span:
+              <img src="images/monsters.webp" alt="" loading="lazy">
+              -->
+            </span>
+            <span class="creature-portrait__label">Monsters</span>
+          </a>
+
+          <a class="creature-portrait creature-portrait--two" href="characters.html">
+            <span class="creature-portrait__art" aria-hidden="true">
+              <!-- Add artwork later, inside this span:
+              <img src="images/characters.webp" alt="" loading="lazy">
+              -->
+            </span>
+            <span class="creature-portrait__label">Characters</span>
+          </a>
+
+          <a class="creature-portrait creature-portrait--three" href="organizations.html">
+            <span class="creature-portrait__art" aria-hidden="true">
+              <!-- Add artwork later, inside this span:
+              <img src="images/organizations.webp" alt="" loading="lazy">
+              -->
+            </span>
+            <span class="creature-portrait__label">Organizations</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="pantheon-section"
+      id="pantheon"
+      aria-labelledby="pantheon-heading"
+    >
+      <div class="container pantheon-layout">
+        <div class="section-content">
+          <p class="eyebrow">
+            No prayer goes unanswered...
+          </p>
+
+          <h2 id="pantheon-heading">
+            The Pantheon
+          </h2>
+
+          <p>
+            Between the Ogdoneans and the Devoured, there’s no shortage of cosmic forces that threaten reality as you know it.
+          </p>
+
+          <a class="button button--cream" href="pantheon.html">
+            Ask a God
+          </a>
+        </div>
+
+        <div class="pantheon-artwork">
+          <!--
+          <img
+            src="images/pantheon-character.webp"
+            alt=""
+            loading="lazy"
+          >
+          -->
+        </div>
+
+        <figure class="pantheon-quote">
+          <blockquote>
+            <p>
+              “The first child of Alprima and Hathor, Toth brought about mathematical reality and perpetual data. His work became groundbreaking in helping the rest of the Ogdoneans map out their ideas. The god of knowledge continues to implement new ways of quantifying the concepts created by other gods and informing them on the manners in which they may be cohesively implemented.”
+            </p>
+          </blockquote>
+
+          <figcaption>
+            — Kido, <cite>"Field Reports"</cite>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- COMMUNITY / NEWS: original desktop arrangement; compact mobile layout. -->
+    <section
+      class="community-section"
+      id="community"
+      aria-labelledby="community-heading"
+    >
+      <div class="container community-layout">
+        <div class="community-feature">
+          <h2 id="community-heading"><span class="community-heading--full">New Adventures Await!</span><span class="community-heading--short">New Adventures!</span></h2>
+
+          <div class="community-feature-media">
+            <div
+              class="feature-story feature-story--green"
+              id="community-panel-monsters"
+              role="tabpanel"
+              aria-labelledby="community-tab-monsters"
+              tabindex="0"
+            >
+              <a class="feature-story__read-more" href="news/updated-monster-sheets.html" aria-label="Read more about Updated Monster Sheets">Read More</a>
+              <!-- Optional artwork: add an image here when it is ready.
+              <img class="feature-story__image" src="images/monsters-update.webp" alt="" loading="lazy">
+              -->
+              <div class="feature-story__content">
+                <p class="feature-story__category">Bestiary News</p>
+                <h3>Updated Monster Sheets!</h3>
+                <p><time datetime="2026-12-06">12/6/26</time> New mechanics and expanded lore for all your favorite monsters.</p>
+              </div>
+            </div>
+
+            <div
+              class="feature-story feature-story--blue"
+              id="community-panel-classes"
+              role="tabpanel"
+              aria-labelledby="community-tab-classes"
+              tabindex="0" hidden
+            >
+              <a class="feature-story__read-more" href="news/new-class-options.html" aria-label="Read more about New Class Options">Read More</a>
+              <!-- Optional artwork: add an image here when it is ready.
+              <img class="feature-story__image" src="images/classes-update.webp" alt="" loading="lazy">
+              -->
+              <div class="feature-story__content">
+                <p class="feature-story__category">Character Options</p>
+                <h3>New Class Options!</h3>
+                <p><time datetime="2026-12-15">12/15/26</time> Introducing three new character classes with unique abilities and playstyles.</p>
+              </div>
+            </div>
+
+            <div
+              class="feature-story feature-story--purple"
+              id="community-panel-locations"
+              role="tabpanel"
+              aria-labelledby="community-tab-locations"
+              tabindex="0" hidden
+            >
+              <a class="feature-story__read-more" href="news/location-updates.html" aria-label="Read more about Location Updates">Read More</a>
+              <!-- Optional artwork: add an image here when it is ready.
+              <img class="feature-story__image" src="images/locations-update.webp" alt="" loading="lazy">
+              -->
+              <div class="feature-story__content">
+                <p class="feature-story__category">World of Ghen’hara</p>
+                <h3>Location Updates!</h3>
+                <p><time datetime="2026-12-20">12/20/26</time> New regions and expanded lore for your adventures.</p>
+              </div>
+            </div>
+
+            <div
+              class="feature-story feature-story--cream"
+              id="community-panel-items"
+              role="tabpanel"
+              aria-labelledby="community-tab-items"
+              tabindex="0" hidden
+            >
+              <a class="feature-story__read-more" href="news/item-updates.html" aria-label="Read more about Item Updates">Read More</a>
+              <!-- Optional artwork: add an image here when it is ready.
+              <img class="feature-story__image" src="images/items-update.webp" alt="" loading="lazy">
+              -->
+              <div class="feature-story__content">
+                <p class="feature-story__category">Equipment News</p>
+                <h3>Item Updates!</h3>
+                <p><time datetime="2026-12-25">12/25/26</time> New equipment and expanded inventory options for your characters.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community-updates">
+          <a class="button button--red" href="community.html">Visit Community</a>
+
+          <ul class="update-list" role="tablist" aria-label="Community updates" aria-orientation="vertical">
+            <li role="presentation">
+              <button
+                type="button"
+                class="update-card update-card--green"
+                id="community-tab-monsters"
+                role="tab"
+                aria-controls="community-panel-monsters"
+                aria-selected="true"
+                tabindex="0"
+              >
+                <span class="update-card__title">Updated Monster Sheets!</span>
+                <span class="update-card__description"><time datetime="2026-12-06">12/6/26</time> New mechanics and expanded lore for all your favorite monsters.</span>
+              </button>
+            </li>
+            <li role="presentation">
+              <button
+                type="button"
+                class="update-card update-card--blue"
+                id="community-tab-classes"
+                role="tab"
+                aria-controls="community-panel-classes"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="update-card__title">New Class Options!</span>
+                <span class="update-card__description"><time datetime="2026-12-15">12/15/26</time> Introducing three new character classes with unique abilities and playstyles.</span>
+              </button>
+            </li>
+            <li role="presentation">
+              <button
+                type="button"
+                class="update-card update-card--purple"
+                id="community-tab-locations"
+                role="tab"
+                aria-controls="community-panel-locations"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="update-card__title">Location Updates!</span>
+                <span class="update-card__description"><time datetime="2026-12-20">12/20/26</time> New regions and expanded lore for your adventures.</span>
+              </button>
+            </li>
+            <li role="presentation">
+              <button
+                type="button"
+                class="update-card update-card--cream"
+                id="community-tab-items"
+                role="tab"
+                aria-controls="community-panel-items"
+                aria-selected="false"
+                tabindex="-1"
+              >
+                <span class="update-card__title">Item Updates!</span>
+                <span class="update-card__description"><time datetime="2026-12-25">12/25/26</time> New equipment and expanded inventory options for your characters.</span>
+              </button>
+            </li>
+          </ul>
+          <a class="community-view-all" href="news.html">View All News</a>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="play-section"
+      id="play"
+      aria-label="Get The Wishful Thinkers"
+    >
+      <div class="container">
+        <div class="play-media">
+          <!--
+          <img
+            src="images/game-promotion.webp"
+            alt="The Wishful Thinkers game."
+            loading="lazy"
+          >
+          -->
+        </div>
+
+        <a class="button button--gold" href="play.html">
+          Get It Now
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-layout">
+        <div class="footer-brand">
+          <h2>The Wishful Thinkers</h2>
+
+          <p>
+            Follow the adventure, and get the most recent updates
+            from our socials.
+          </p>
+
+          <nav class="social-links" aria-label="Social media">
+            <ul>
+              <li>
+                <a
+                  href="https://www.facebook.com/YOUR_PAGE"
+                  aria-label="Facebook"
+                >
+                  <img
+                    src="images/Facebook.svg"
+                    alt=""
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  >
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://twitter.com/YOUR_HANDLE"
+                  aria-label="Twitter"
+                >
+                  <img
+                    src="images/Twitter.svg"
+                    alt=""
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  >
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://www.instagram.com/YOUR_HANDLE/"
+                  aria-label="Instagram"
+                >
+                  <img
+                    src="images/Instagram.svg"
+                    alt=""
+                    width="70"
+                    height="70"
+                    loading="lazy"
+                  >
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <nav
+          class="footer-nav"
+          aria-labelledby="footer-resources-heading"
+        >
+          <h2 id="footer-resources-heading">
+            Resources
+          </h2>
+
+          <ul>
+            <li><a href="rules.html">Rules</a></li>
+            <li><a href="glossary.html">Glossary</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="one-shots.html">One-shots</a></li>
+          </ul>
+        </nav>
+
+        <nav
+          class="footer-nav"
+          aria-labelledby="footer-community-heading"
+        >
+          <h2 id="footer-community-heading">
+            Community
+          </h2>
+
+          <ul>
+            <li><a href="news.html">News</a></li>
+            <li><a href="forum.html">Forum</a></li>
+            <li><a href="roadmap.html">Roadmap</a></li>
+          </ul>
+        </nav>
+
+        <a class="footer-logo" href="index.html">
+          <img
+            src="images/TWT-Logo-DR1.svg"
+            alt="The Wishful Thinkers — home"
+            width="220"
+            height="125"
+            loading="lazy"
+          >
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          <small>
+            &copy; 2026 The Wishful Thinkers. All rights reserved.
+          </small>
+        </p>
+
+        <nav class="legal-links" aria-label="Legal information">
+          <ul>
+            <li>
+              <a href="privacy-policy.html">Privacy Policy</a>
+            </li>
+            <li>
+              <a href="terms-and-conditions.html">
+                Terms &amp; Conditions
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>
