@@ -1751,3 +1751,10 @@ main section { scroll-margin-top: 10rem; }
   }
 
 }
+
+@media (max-width: 60rem) {
+  .community-updates > .button {
+    line-height: 0.95;
+    padding-block: 0.65rem;
+  }
+}
