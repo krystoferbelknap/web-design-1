@@ -336,107 +336,121 @@ main h2 {
   margin-left: auto;
 }
 
-.bestiary-artwork {
+.bestiary-orbs {
   grid-area: artwork;
   position: relative;
-  aspect-ratio: 1;
+  isolation: isolate;
+  width: 100%;
+  /* Slightly taller than the old square so the third label has room. */
+  aspect-ratio: 1 / 1.1;
+  overflow: visible;
 }
 
-/* Bestiary: each colored circle and its label act as one link. */
-.creature-portrait {
+/* Existing category positions, re-used as artwork anchor points. */
+.bestiary-orb {
   position: absolute;
-  z-index: 1;
   display: block;
   aspect-ratio: 1;
   color: var(--color-cream);
   text-decoration: none;
 }
 
-.creature-portrait__art {
+.bestiary-orb__art {
+  position: relative;
   display: block;
   width: 100%;
   height: 100%;
-  overflow: hidden;
-  border: clamp(0.25rem, 0.55vw, 0.5rem) solid;
-  border-radius: 50%;
-  transition: transform 160ms ease, box-shadow 160ms ease;
+  overflow: visible; /* Let the figures break outside their circles. */
+  transition: transform 220ms ease;
 }
 
-.creature-portrait__art img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.creature-portrait__label {
+/* These PNGs already contain their colored circles.
+   Match the circles' apparent diameter rather than the square PNG canvas. */
+.bestiary-orb__art img {
   position: absolute;
-  top: calc(100% + .45rem);
+  left: var(--art-left, 50%);
+  top: var(--art-top, 50%);
+  display: block;
+  width: var(--art-width, 100%);
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 .35rem .45rem rgba(0, 0, 0, .16));
+  user-select: none;
+}
+
+.bestiary-orb__label {
+  position: absolute;
+  z-index: 4;
+  top: var(--label-position, calc(100% + .55rem));
   left: 50%;
   transform: translateX(-50%);
+  color: var(--color-cream);
   font-family: var(--font-buttons);
-  font-size: clamp(.8125rem, 1.35vw, 1.125rem);
+  font-size: clamp(.8rem, 1.35vw, 1.125rem);
   font-weight: 700;
   line-height: 1.2;
   letter-spacing: .02em;
   text-align: center;
+  text-shadow: 0 2px 4px var(--color-background);
   white-space: nowrap;
-  text-shadow: 0 1px 3px var(--color-background);
 }
 
-.creature-portrait:hover,
-.creature-portrait:focus-visible {
-  text-decoration: none;
-}
-
-.creature-portrait:hover .creature-portrait__art,
-.creature-portrait:focus-visible .creature-portrait__art {
-  transform: translateY(-3px);
-  box-shadow: 0 0 0 3px rgba(255, 248, 231, .3);
-}
-
-.creature-portrait:hover .creature-portrait__label,
-.creature-portrait:focus-visible .creature-portrait__label {
-  color: var(--color-gold);
-}
-
-.creature-portrait:focus-visible { outline: none; }
-.creature-portrait:focus-visible .creature-portrait__art {
-  outline: 3px solid var(--color-cream);
-  outline-offset: 5px;
-}
-
-.creature-portrait--one {
+/* Green graphic's circle is about 65% of its full transparent canvas. */
+.bestiary-orb--monsters {
+  z-index: 3;
   top: 0;
   left: 30%;
   width: 40%;
-}
-.creature-portrait--one .creature-portrait__art {
-  background: var(--color-green);
-  border-color: var(--color-green-border);
+  --art-width: 153%;
+  --art-left: 47%;
+  --art-top: 56.5%;
+  --label-position: calc(122% + .3rem);
 }
 
-.creature-portrait--two {
+/* Purple graphic's circle fills about 84% of its PNG canvas. */
+.bestiary-orb--characters {
+  z-index: 2;
   top: 40%;
   left: 0;
   width: 40%;
-}
-.creature-portrait--two .creature-portrait__art {
-  background: var(--color-purple);
-  border-color: var(--color-purple-border);
+  --art-width: 121%;
+  --art-top: 57%;
+  --label-position: calc(124% + .25rem);
 }
 
-.creature-portrait--three {
+/* Keep the original pink circle until Organizations artwork is ready. */
+.bestiary-orb--organizations {
+  z-index: 1;
   top: 49%;
   left: 50%;
   width: 50%;
 }
-.creature-portrait--three .creature-portrait__art {
+.bestiary-orb__art--placeholder {
+  border: clamp(.25rem, .55vw, .5rem) solid var(--color-red);
+  border-radius: 50%;
   background: var(--color-pink);
-  border-color: var(--color-red);
+}
+
+.bestiary-orb:hover,
+.bestiary-orb:focus-visible { text-decoration: none; }
+.bestiary-orb:hover .bestiary-orb__art,
+.bestiary-orb:focus-visible .bestiary-orb__art {
+  transform: translateY(-3px);
+}
+.bestiary-orb:hover .bestiary-orb__label,
+.bestiary-orb:focus-visible .bestiary-orb__label {
+  color: var(--color-gold);
+}
+.bestiary-orb:focus-visible { outline: none; }
+.bestiary-orb:focus-visible .bestiary-orb__art {
+  border-radius: 50%;
+  outline: 3px solid var(--color-cream);
+  outline-offset: 5px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .creature-portrait__art { transition: none; }
+  .bestiary-orb__art { transition: none; }
 }
 
 .pantheon-layout {
@@ -775,7 +789,7 @@ main h2 {
   width: 100%;
   height: 100%;
   border: 0;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 .play-section {
@@ -969,7 +983,7 @@ main h2 {
     margin-left: 0;
   }
 
-  .bestiary-artwork {
+  .bestiary-orbs {
     width: min(100%, 40rem);
     margin-inline: auto;
   }
@@ -1757,4 +1771,19 @@ main section { scroll-margin-top: 10rem; }
     line-height: 0.95;
     padding-block: 0.65rem;
   }
+}
+
+.bestiary-orb--organizations .bestiary-orb__art {
+  display: grid;
+  place-items: center;
+}
+
+/* Override the positioning used by the illustrated PNGs */
+.bestiary-orb--organizations .bestiary-orb__art img {
+  position: static;
+  width: 72%;
+  max-width: 72%;
+  height: auto;
+  transform: none;
+  filter: none;
 }

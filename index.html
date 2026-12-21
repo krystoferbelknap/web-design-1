@@ -189,33 +189,49 @@
           </a>
         </div>
 
-        <div class="bestiary-artwork" aria-label="Explore bestiary categories">
-          <!-- These are navigation links. Update their href values when your category pages are ready. -->
-          <a class="creature-portrait creature-portrait--one" href="monsters.html">
-            <span class="creature-portrait__art" aria-hidden="true">
-              <!-- Add artwork later, inside this span:
-              <img src="images/monsters.webp" alt="" loading="lazy">
-              -->
+        <!-- Transparent artwork preserves the illustrations beyond each circle. -->
+        <div class="bestiary-orbs" aria-label="Explore bestiary and societies categories">
+          <a class="bestiary-orb bestiary-orb--monsters" href="monsters.html">
+            <span class="bestiary-orb__art" aria-hidden="true">
+              <img
+                src="images/TWT_MonstersCircle.webp"
+                alt="Circle illustration of the monsters in The Wishful Thinkers."
+                width="2047"
+                height="2047"
+                loading="lazy"
+                decoding="async"
+              >
             </span>
-            <span class="creature-portrait__label">Monsters</span>
+            <span class="bestiary-orb__label">Monsters</span>
           </a>
 
-          <a class="creature-portrait creature-portrait--two" href="characters.html">
-            <span class="creature-portrait__art" aria-hidden="true">
-              <!-- Add artwork later, inside this span:
-              <img src="images/characters.webp" alt="" loading="lazy">
-              -->
+          <a class="bestiary-orb bestiary-orb--characters" href="characters.html">
+            <span class="bestiary-orb__art" aria-hidden="true">
+              <img
+                src="images/TWT_RacesCircle.webp"
+                alt="Circle illustration of the playable races in The Wishful Thinkers."
+                width="2048"
+                height="2048"
+                loading="lazy"
+                decoding="async"
+              >
             </span>
-            <span class="creature-portrait__label">Characters</span>
+            <span class="bestiary-orb__label">Characters</span>
           </a>
 
-          <a class="creature-portrait creature-portrait--three" href="organizations.html">
-            <span class="creature-portrait__art" aria-hidden="true">
-              <!-- Add artwork later, inside this span:
-              <img src="images/organizations.webp" alt="" loading="lazy">
-              -->
+          <!-- Third circle remains ready for your future Organizations illustration. -->
+          <a class="bestiary-orb bestiary-orb--organizations" href="organizations.html">
+            <span class="bestiary-orb__art bestiary-orb__art--placeholder" aria-hidden="true">
+              <img
+                src="images/TWT-Logo-DR1.svg"
+                alt=""
+                width="220"
+                height="125"
+                loading="lazy"
+              >
             </span>
-            <span class="creature-portrait__label">Organizations</span>
+
+            <span class="bestiary-orb__label">Organizations</span>
           </a>
         </div>
       </div>
@@ -241,18 +257,16 @@
           </p>
 
           <a class="button button--cream" href="pantheon.html">
-            Ask a God
+            Meet the Gods
           </a>
         </div>
 
         <div class="pantheon-artwork">
-          <!--
           <img
-            src="images/pantheon-character.webp"
-            alt=""
+            src="images/toth.webp"
+            alt="Toth, the god of knowledge"
             loading="lazy"
           >
-          -->
         </div>
 
         <figure class="pantheon-quote">
@@ -288,7 +302,7 @@
               tabindex="0"
             >
               <a class="feature-story__read-more" href="news/updated-monster-sheets.html" aria-label="Read more about Updated Monster Sheets">Read More</a>
-              <img class="feature-story__image" src="images/marek-piwnicki-vH8XuT81lAY-unsplash.webp" alt="" loading="lazy">
+              <img class="feature-story__image" src="images/marek-piwnicki-vH8XuT81lAY-unsplash.webp" alt="illustration of a dragon" loading="lazy">
               <div class="feature-story__content">
                 <p class="feature-story__category">Bestiary News</p>
                 <h3>Updated Monster Sheets!</h3>
@@ -304,7 +318,7 @@
               tabindex="0" hidden
             >
               <a class="feature-story__read-more" href="news/new-class-options.html" aria-label="Read more about New Class Options">Read More</a>
-              <img class="feature-story__image" src="images/dawid-tkocz-gxMPBrncWGM-unsplash.webp" alt="" loading="lazy">
+              <img class="feature-story__image" src="images/dawid-tkocz-gxMPBrncWGM-unsplash.webp" alt="magical scroll flying in a library" loading="lazy">
               <div class="feature-story__content">
                 <p class="feature-story__category">Character Options</p>
                 <h3>New Class Options!</h3>
@@ -320,7 +334,7 @@
               tabindex="0" hidden
             >
               <a class="feature-story__read-more" href="news/location-updates.html" aria-label="Read more about Location Updates">Read More</a>
-              <img class="feature-story__image" src="images/matilda-krantz-lzEBmA5yQj4-unsplash.webp" alt="" loading="lazy">
+              <img class="feature-story__image" src="images/matilda-krantz-lzEBmA5yQj4-unsplash.webp" alt="outdoor scene with dice" loading="lazy">
               <div class="feature-story__content">
                 <p class="feature-story__category">World of Ghen’hara</p>
                 <h3>Location Updates!</h3>
@@ -336,7 +350,7 @@
               tabindex="0" hidden
             >
               <a class="feature-story__read-more" href="news/item-updates.html" aria-label="Read more about Item Updates">Read More</a>
-              <img class="feature-story__image" src="images/janos-venczak-EVR26myHl3A-unsplash.webp" alt="" loading="lazy">
+              <img class="feature-story__image" src="images/janos-venczak-EVR26myHl3A-unsplash.webp" alt="a pile of treasure" loading="lazy">
               <div class="feature-story__content">
                 <p class="feature-story__category">Equipment News</p>
                 <h3>Item Updates!</h3>
@@ -419,13 +433,11 @@
     >
       <div class="container">
         <div class="play-media">
-          <!--
           <img
-            src="images/game-promotion.webp"
-            alt="The Wishful Thinkers game."
+            src="images/DnDTabletopPlayers.webp"
+            alt="Gamers playing dungeons and dragons at a table with dice, character sheets, and miniatures."
             loading="lazy"
           >
-          -->
         </div>
 
         <a class="button button--gold" href="play.html">
@@ -456,7 +468,7 @@
                 >
                   <img
                     src="images/Facebook.svg"
-                    alt=""
+                    alt="facebook logo"
                     width="70"
                     height="70"
                     loading="lazy"
@@ -471,7 +483,7 @@
                 >
                   <img
                     src="images/Twitter.svg"
-                    alt=""
+                    alt="twitter logo"
                     width="70"
                     height="70"
                     loading="lazy"
@@ -486,7 +498,7 @@
                 >
                   <img
                     src="images/Instagram.svg"
-                    alt=""
+                    alt="instagram logo"
                     width="70"
                     height="70"
                     loading="lazy"
